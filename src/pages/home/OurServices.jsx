@@ -41,14 +41,8 @@ export default function OurServices() {
     <section className="py-16 bg-gray-100 flex justify-center">
       <div className="w-[90%] max-w-6xl">
         {/* Card-like container with big rounded corners and dark teal background */}
-        <div
-          className="rounded-2xl overflow-hidden shadow-2xl"
-          style={{ backgroundColor: "#04393b" }}
-        >
+        <div className="rounded-2xl overflow-hidden shadow-2xl bg-[#04393b]">
           <div className="px-10 py-12 text-center">
-            {/* small separator */}
-            <div className="mx-auto w-10 h-1 bg-white rounded mb-6 opacity-40" />
-
             <h2 className="text-3xl font-semibold text-white">Our Services</h2>
             <p className="max-w-2xl mx-auto mt-4 text-sm text-slate-200">
               Enjoy fast, reliable parcel delivery with real-time tracking and
@@ -56,11 +50,8 @@ export default function OurServices() {
               deliver on time, every time.
             </p>
 
-            {/* small colored indicator under header (like screenshot) */}
-            <div className="flex justify-center mt-6"></div>
-
             {/* Grid of cards */}
-            <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {services.map((s, idx) => {
                 const isHovered = idx === hoverIndex;
                 return (

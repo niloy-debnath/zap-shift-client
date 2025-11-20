@@ -8,7 +8,7 @@ import linkedinlogo from "../../../assets/linkedinlogo.png";
 
 const Footer = () => {
   return (
-    <footer className="footer footer-horizontal footer-center bg-[#0B0B0B] text-primary-content p-10 rounded-xl">
+    <footer className="footer footer-horizontal max-w-7xl mx-auto footer-center bg-[#0B0B0B] sm:w-[90%] text-primary-content p-10 rounded-xl">
       <aside>
         <div>
           <Logo></Logo>

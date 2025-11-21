@@ -12,44 +12,49 @@ import amazonvector from "../../assets/brands/amazon_vector.png";
 
 const Brands = () => {
   return (
-    <Swiper
-      slidesPerView={4}
-      centeredSlides={true}
-      spaceBetween={30}
-      grabCursor={true}
-      loop={true}
-      pagination={{
-        clickable: true,
-      }}
-      autoplay={{
-        delay: 2500,
-        disableOnInteraction: false,
-      }}
-      modules={[Pagination, Autoplay]}
-      className="mySwiper my-25"
-    >
-      <SwiperSlide>
-        <img src={amazon} alt="" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={casio} alt="" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={star} alt="" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={startpeople} alt="" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={randstad} alt="" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={moonstar} alt="" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={amazonvector} alt="" />
-      </SwiperSlide>
-    </Swiper>
+    <div className="my-25">
+      <h1 className="font-bold text-3xl text-center mb-10">
+        We've helped thousands of sales teams
+      </h1>
+      <Swiper
+        slidesPerView={5}
+        centeredSlides={true}
+        spaceBetween={30}
+        grabCursor={true}
+        loop={true}
+        pagination={{
+          clickable: true,
+        }}
+        autoplay={{
+          delay: 2500,
+          disableOnInteraction: false,
+        }}
+        modules={[Pagination, Autoplay]}
+        className="mySwiper mb-25"
+      >
+        <SwiperSlide>
+          <img src={amazon} alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src={casio} alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src={star} alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src={startpeople} alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src={randstad} alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src={moonstar} alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src={amazonvector} alt="" />
+        </SwiperSlide>
+      </Swiper>
+    </div>
   );
 };
 

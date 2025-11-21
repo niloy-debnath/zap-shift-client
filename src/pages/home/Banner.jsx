@@ -8,7 +8,14 @@ import banner3 from "../../assets/banner/banner3.png";
 
 const Banner = () => {
   return (
-    <Carousel autoPlay={true}>
+    <Carousel
+      autoPlay={true}
+      infiniteLoop
+      interval={3000}
+      showThumbs={false}
+      showStatus={false}
+      stopOnHover={false}
+    >
       <div>
         <img src={banner1} />
       </div>
